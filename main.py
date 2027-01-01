@@ -22,6 +22,7 @@ def main():
         print("3. Send Recruiter Emails")
         print("4. Check Follow-up Due Dates")
         print("5. View Analytics")
+        print("6. Check Recruiter Replies")
         print("7. Generate HTML Dashboard")
         print("8. Exit")
 
