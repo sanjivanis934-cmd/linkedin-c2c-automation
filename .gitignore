@@ -4,3 +4,4 @@ session.json
 __pycache__/
 *.pyc
 *.csv
+resume.pdf
